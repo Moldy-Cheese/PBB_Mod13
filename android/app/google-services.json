@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "525204049885",
+    "firebase_url": "https://mod13-57ac4-default-rtdb.firebaseio.com",
+    "project_id": "mod13-57ac4",
+    "storage_bucket": "mod13-57ac4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:525204049885:android:34cf39cc7da3d51f617034",
+        "android_client_info": {
+          "package_name": "com.example.mod13_103022400103"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDelc3ZquPjLafjY7_PtqZILv4WLrIDm4s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
